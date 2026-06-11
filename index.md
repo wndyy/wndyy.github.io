@@ -4,4 +4,4 @@ Writing about open source, frontend dev, and security.
 
 ## Posts
 
-- [My first post](posts/first-post.md)
+- [ReDoS vulnerability in showdown.js (CVE-2024-1899)](posts/first-post.md)
